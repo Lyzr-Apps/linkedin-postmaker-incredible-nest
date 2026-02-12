@@ -1,0 +1,24 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "698da3ac9bedf36d52f84642",
+      "agent_name": "LinkedIn Post Generator Agent",
+      "agent_type": "text",
+      "node_id": "linkedin_post_generator_agent",
+      "capabilities": {
+        "image_output": false,
+        "voice_output": false,
+        "file_output": false,
+        "knowledge_base": false
+      }
+    }
+  ],
+  "knowledge_bases": [],
+  "schedules": [],
+  "workflow_flow": [
+    "input_node",
+    "linkedin_post_generator_agent",
+    "output_node"
+  ]
+}

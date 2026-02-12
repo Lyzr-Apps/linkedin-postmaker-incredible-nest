@@ -1,0 +1,36 @@
+{
+  "agent_name": "LinkedIn Post Generator Agent",
+  "agent_id": "698da3ac9bedf36d52f84642",
+  "description": "Generates engaging, platform-optimized LinkedIn posts based on user-provided topics, ideas, or key points. Crafts compelling hooks, structures content for readability, suggests relevant hashtags, and maintains professional yet personable tone",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "post_content": "string",
+      "character_count": "number",
+      "tone_applied": "string",
+      "hashtags": [
+        "string"
+      ],
+      "hook_used": "string",
+      "writing_tips": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "post_content": "The complete LinkedIn post text with line breaks and hashtags",
+      "character_count": 0,
+      "tone_applied": "The tone that was used (Professional/Casual/Inspirational/Educational)",
+      "hashtags": [
+        "sample string"
+      ],
+      "hook_used": "The opening hook or first line of the post",
+      "writing_tips": [
+        "sample string"
+      ]
+    }
+  }
+}
